@@ -1,0 +1,1587 @@
+.appShell {
+  min-height: 100vh;
+}
+
+.topNav {
+  position: sticky;
+  top: 0;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.topNavInner {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navLinks {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.navLinks a {
+  text-decoration: none;
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+
+.navLinks a:hover {
+  background: var(--brand-weak);
+}
+
+.linkBtn {
+  border: none;
+  background: transparent;
+  padding: 6px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.linkBtn:hover {
+  background: var(--brand-weak);
+  color: var(--text);
+}
+
+.main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.offlineBanner {
+  max-width: 920px;
+  margin: 10px auto 0;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: rgba(245, 158, 11, 0.14);
+  color: #92400e;
+  border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.error {
+  color: var(--danger);
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  padding: 10px 12px;
+  border-radius: 12px;
+}
+
+.successBanner {
+  color: #166534;
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.28);
+  padding: 12px 14px;
+  border-radius: 14px;
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(34, 197, 94, 0.12);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 14px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.wrapRow {
+  flex-wrap: wrap;
+}
+
+.rowBetween {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.btn,
+.btnSecondary {
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn {
+  background: var(--brand);
+  color: #fff;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btnSecondary {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field input,
+.field select,
+.field textarea {
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  font: inherit;
+  background: #fff;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.listItem {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.listItemRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.thumb {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  object-fit: cover;
+  background: #fff;
+  flex: 0 0 auto;
+}
+
+.thumbPlaceholder {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  border: 1px dashed var(--border);
+  background: rgba(0, 0, 0, 0.02);
+  color: var(--muted);
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.listItemBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.listItemLink {
+  flex: 1;
+  min-width: 0;
+}
+
+.listItemTitleLink {
+  text-decoration: none;
+  color: inherit;
+}
+
+.listItemTitle {
+  font-weight: 650;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.metaLine {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--brand-weak);
+  color: var(--text);
+  font-size: 12px;
+}
+
+.pillButton {
+  border: none;
+  cursor: pointer;
+}
+
+.trendChart {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  min-height: 110px;
+  margin-top: 10px;
+}
+
+.trendBarWrap {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.trendBar {
+  width: 100%;
+  max-width: 34px;
+  border-radius: 999px 999px 8px 8px;
+  background: linear-gradient(180deg, #9f67ff 0%, #7c3aed 100%);
+}
+
+.trendLabel {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.reviewGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.reviewCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reviewImageWrap {
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--border);
+}
+
+.reviewImage {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.reviewAction {
+  margin-top: 10px;
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.problemWorkbench {
+  gap: 14px;
+}
+
+.problemDetailHeader {
+  align-items: flex-start;
+}
+
+.workbenchGrid {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 16px;
+}
+
+.workbenchSide,
+.workbenchMain {
+  min-width: 0;
+}
+
+.problemPreview {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  max-height: min(42vh, 320px);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.problemPreviewTrigger {
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.problemPreviewCard,
+.problemQuickMetaCard {
+  padding: 12px;
+}
+
+.problemPreviewEmpty {
+  width: 100%;
+  min-height: 180px;
+}
+
+.problemActionGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.problemActionGrid .btnSecondary {
+  min-height: 44px;
+}
+
+.problemDangerBtn {
+  border-color: rgba(239, 68, 68, 0.22);
+  color: #b91c1c;
+}
+
+.problemWorkbench .field {
+  min-width: 0;
+}
+
+.problemWorkbench .field input,
+.problemWorkbench .field select,
+.problemWorkbench .field textarea {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.problemLongField textarea {
+  min-height: 96px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  resize: vertical;
+}
+
+.problemAiResultCard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(124, 58, 237, 0.14);
+  background: rgba(124, 58, 237, 0.04);
+}
+
+.problemAiResultHead {
+  align-items: flex-start;
+}
+
+.problemAiTextBlock,
+.problemAiStepItem {
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #fff;
+  padding: 10px 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+
+.problemAiSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.problemAiMetaGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.problemAiRawBlock {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  font-size: 13px;
+}
+
+.problemImageLightbox {
+  width: min(96vw, 1100px);
+  max-height: min(92vh, 960px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.problemImageLightboxClose {
+  align-self: flex-end;
+}
+
+.problemImageLightboxImg {
+  width: 100%;
+  max-height: calc(92vh - 56px);
+  object-fit: contain;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+@media (max-width: 780px) {
+  .workbenchGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .problemActionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .problemActionGrid .btnSecondary {
+    width: 100%;
+  }
+
+  .workbenchMain {
+    gap: 12px;
+  }
+
+  .problemLongField textarea {
+    min-height: 112px;
+    font-size: 16px;
+  }
+
+  .problemAiMetaGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.workbenchMetaGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.worksheetGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.gridFilters {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.btnSmall {
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+.inviteCode {
+  margin-top: 10px;
+  font-size: 22px;
+  letter-spacing: 6px;
+  font-weight: 800;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--brand-weak);
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.stat {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.statLabel {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.statValue {
+  font-size: 22px;
+  font-weight: 750;
+}
+
+.guardianDashboardPage {
+  gap: 16px;
+}
+
+.guardianSectionTitle {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.guardianHeroCard {
+  display: block;
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.1), rgba(255, 255, 255, 0.95));
+}
+
+.guardianHeroMain {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.guardianHeroMain h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.guardianChildTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.guardianTopBar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.guardianTopBarMain {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  min-width: 0;
+  margin-left: auto;
+}
+
+.guardianTopMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-start;
+}
+
+.guardianHeroMetricValue {
+  font-size: 34px;
+  font-weight: 900;
+  color: var(--brand);
+  line-height: 1;
+}
+
+.guardianHeroMetricRow,
+.guardianOverviewMiniGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.guardianHeroStatCard {
+  min-height: 108px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.82);
+  border-color: rgba(124, 58, 237, 0.14);
+}
+
+.guardianOverviewCard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.06);
+}
+
+.guardianOverviewHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.guardianChildTab {
+  min-height: 42px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.guardianChildTab.active {
+  border-color: rgba(124, 58, 237, 0.3);
+  background: var(--brand-weak);
+  color: var(--brand);
+}
+
+.guardianQuickGrid,
+.guardianToolsGrid {
+  display: grid;
+  gap: 12px;
+}
+
+.guardianQuickGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.guardianToolsGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.guardianQuickCard {
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(248, 250, 252, 0.95));
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  min-height: 128px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.guardianQuickCard:hover {
+  transform: translateY(-2px);
+  border-color: rgba(124, 58, 237, 0.28);
+  box-shadow: 0 18px 32px rgba(15, 23, 42, 0.08);
+}
+
+.guardianQuickEyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.guardianQuickTitle {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.guardianQuickMeta {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.guardianEmptyCard {
+  background: linear-gradient(180deg, rgba(124, 58, 237, 0.06), rgba(124, 58, 237, 0.02));
+}
+
+.guardianSummaryNote {
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px dashed rgba(124, 58, 237, 0.18);
+  background: rgba(124, 58, 237, 0.04);
+}
+
+.guardianToolsPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.guardianToolCard {
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.04);
+}
+
+.guardianToolLinkCard {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.guardianConfigPage {
+  gap: 16px;
+}
+
+.guardianConfigHero,
+.guardianConfigForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.guardianConfigHero h1 {
+  margin: 0;
+}
+
+.guardianConfigScope {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.guardianConfigGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.guardianConfigToggle {
+  min-width: 0;
+}
+
+.guardianConfigHint,
+.guardianConfigSuccess {
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(124, 58, 237, 0.12);
+  background: rgba(124, 58, 237, 0.05);
+}
+
+.guardianConfigActions {
+  flex-wrap: wrap;
+}
+
+.installHintCard {
+  border-style: dashed;
+}
+
+.installEntryRow {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.practiceStage {
+  width: min(100%, 860px);
+  min-height: calc(100vh - 132px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.practiceHero {
+  text-align: center;
+  padding-top: 6px;
+}
+
+.practiceHero h1 {
+  margin: 0;
+  font-size: 40px;
+}
+
+.practiceHero .muted {
+  font-size: 18px;
+}
+
+.practiceQuestionCard,
+.practiceAnswerCard {
+  width: 100%;
+  padding: 22px 24px;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.practiceQuestionCard {
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+}
+
+.practiceAnswerCard {
+  min-height: 280px;
+  border-color: rgba(59, 130, 246, 0.28);
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.08);
+}
+
+.practiceCardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.practiceCardTitle,
+.practiceAnswerTitle {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.practiceAnswerTitle {
+  color: #2563eb;
+  margin-bottom: 16px;
+}
+
+.practiceQuestionText {
+  white-space: pre-wrap;
+  font-size: 29px;
+  line-height: 1.8;
+  width: 100%;
+  min-height: 168px;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 12px;
+}
+
+.practiceReviewQuestion,
+.practiceReviewText {
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.7;
+}
+
+.practiceReviewQuestion {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.practiceQuestionCompare {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.practiceQuestionBlock {
+  border-radius: 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  background: rgba(248, 250, 252, 0.9);
+}
+
+.practiceQuestionBlock.original {
+  background: rgba(241, 245, 249, 0.9);
+}
+
+.practiceQuestionBlock.current {
+  background: rgba(237, 233, 254, 0.32);
+  border-color: rgba(124, 58, 237, 0.18);
+}
+
+.practiceQuestionBlockLabel {
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.practiceReviewCard {
+  border-left: 4px solid rgba(99, 102, 241, 0.18);
+}
+
+.practiceReviewCard.wrong {
+  border-left-color: rgba(239, 68, 68, 0.92);
+  background: rgba(254, 242, 242, 0.95);
+  box-shadow: inset 0 0 0 1px rgba(239, 68, 68, 0.14);
+}
+
+.practiceAnswerCard input,
+.practiceAnswerCard textarea {
+  background: #fafafa;
+  border-color: #d7dbe3;
+  font-size: 18px;
+}
+
+.practiceAnswerCard textarea {
+  min-height: 68px;
+}
+
+.practiceSubmitBar {
+  display: flex;
+  justify-content: center;
+  position: sticky;
+  bottom: 12px;
+  z-index: 5;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.practiceSubmitBtn {
+  min-width: 220px;
+  min-height: 56px;
+  border-radius: 16px;
+  font-size: 20px;
+  background: var(--brand);
+  box-shadow: 0 12px 28px rgba(124, 58, 237, 0.24);
+}
+
+.practiceResultOk {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(34, 197, 94, 0.08);
+  border: 1px solid rgba(34, 197, 94, 0.18);
+}
+
+.helpHero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.9fr);
+  gap: 18px;
+  align-items: stretch;
+}
+
+.helpHeroBody h1 {
+  margin: 8px 0 10px;
+}
+
+.helpHeroStats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.helpGridTwo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.helpStepList,
+.helpFaqList {
+  display: grid;
+  gap: 12px;
+}
+
+.helpStepItem {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.helpStepNo {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(135deg, #7c3aed, #8b5cf6);
+  box-shadow: 0 10px 24px rgba(124, 58, 237, 0.22);
+}
+
+.helpStepTitle,
+.helpFaqQ,
+.helpMasteryTitle,
+.helpLinkTitle {
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.helpMasteryGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+}
+
+.helpMasteryCard,
+.helpLinkCard {
+  border-radius: 14px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  background: rgba(248, 250, 252, 0.94);
+}
+
+.helpMasteryArrow {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.helpFaqItem {
+  border-radius: 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  background: rgba(248, 250, 252, 0.92);
+}
+
+.helpLinkGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.helpLinkCard {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.helpLinkCard:hover {
+  transform: translateY(-1px);
+  border-color: rgba(124, 58, 237, 0.26);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.08);
+}
+
+.growthHead h1 {
+  margin-bottom: 4px;
+}
+
+.growthRoleTitle {
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.growthRoleMotto {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.growthHeroCard {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+  overflow: hidden;
+}
+
+.growthHeroImage {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  border-radius: 22px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+.growthHeroBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.growthHeroBody h2 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.growthCelebrateMask {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(15, 23, 42, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.growthCelebrateCard {
+  width: min(420px, 100%);
+  padding: 18px;
+  border-radius: 24px;
+  background: #fff;
+  border: 1px solid var(--border);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: center;
+}
+
+.growthCelebrateImage {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+}
+
+.growthCelebrateTitle {
+  font-size: 26px;
+  font-weight: 900;
+  color: var(--brand);
+}
+
+.growthCelebrateLevel {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.growthSummaryGrid,
+.growthTodayGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.growthCheckinRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.growthCheckinBtn {
+  min-width: 180px;
+}
+
+.growthProgressNames {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-weight: 700;
+}
+
+.growthProgressTrack {
+  width: 100%;
+  height: 16px;
+  border-radius: 999px;
+  background: #efe9ff;
+  overflow: hidden;
+}
+
+.growthProgressFill {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.growthWeekRow {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.growthWeekCell {
+  padding: 12px 10px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: #fff;
+  text-align: center;
+}
+
+.growthWeekCell.checked {
+  background: rgba(124, 58, 237, 0.08);
+  border-color: rgba(124, 58, 237, 0.2);
+}
+
+.growthWeekDay {
+  font-weight: 700;
+}
+
+.growthWeekMark {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.growthGallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.growthBugCard {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.growthBugCard.current {
+  border-color: rgba(124, 58, 237, 0.35);
+  box-shadow: 0 12px 28px rgba(124, 58, 237, 0.12);
+}
+
+.growthBugCard.locked {
+  opacity: 0.7;
+}
+
+.growthBugImage {
+  width: 108px;
+  height: 108px;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  flex: 0 0 auto;
+}
+
+.growthBugBody {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.growthBugName,
+.growthEventTitle {
+  font-weight: 700;
+}
+
+.growthEventDelta {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--brand);
+}
+
+.growthHomeCard {
+  display: flex;
+  gap: 14px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.growthHomeImage {
+  width: 110px;
+  height: 110px;
+  border-radius: 20px;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  flex: 0 0 auto;
+}
+
+.growthHomeBody {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.growthHomeStats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.mobileTabBar {
+  display: none;
+}
+
+@media (max-width: 520px) {
+  .topNav {
+    position: sticky;
+    z-index: 20;
+  }
+  .topNavInner {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .navLinks {
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-end;
+  }
+  .navLinks .muted {
+    flex-basis: 100%;
+    font-size: 12px;
+  }
+  .linkedText {
+    display: none;
+  }
+  .main {
+    padding: 12px;
+    padding-bottom: 88px;
+  }
+  h1 {
+    font-size: 22px;
+  }
+  .card {
+    padding: 12px;
+  }
+  .practiceHero h1 {
+    font-size: 30px;
+  }
+  .practiceHero .muted {
+    font-size: 15px;
+  }
+  .practiceQuestionCard,
+  .practiceAnswerCard {
+    padding: 16px;
+    border-radius: 18px;
+  }
+  .practiceQuestionCard {
+    min-height: 220px;
+  }
+  .practiceAnswerCard {
+    min-height: 250px;
+  }
+  .practiceCardHead {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 14px;
+  }
+  .practiceCardTitle,
+  .practiceAnswerTitle {
+    font-size: 22px;
+  }
+  .practiceQuestionText {
+    font-size: 20px;
+    line-height: 1.7;
+    min-height: 112px;
+    padding-top: 8px;
+  }
+  .practiceAnswerCard textarea {
+    min-height: 56px;
+  }
+  .practiceSubmitBar {
+    bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+  .practiceSubmitBtn {
+    width: 100%;
+    min-width: 0;
+    font-size: 18px;
+  }
+  .growthHeroCard {
+    grid-template-columns: 1fr;
+  }
+
+  .helpHero,
+  .helpGridTwo {
+    grid-template-columns: 1fr;
+  }
+
+  .helpHeroStats,
+  .helpLinkGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .helpMasteryGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .helpMasteryArrow {
+    text-align: center;
+  }
+  .growthHeroImage {
+  .growthHeroImage {
+    aspect-ratio: 4 / 3;
+  }
+  .growthHeroBody h2 {
+    font-size: 26px;
+  }
+  .growthCelebrateCard {
+    padding: 14px;
+  }
+  .growthHomeCard {
+    flex-direction: column;
+  }
+  .growthHomeImage {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+  .growthSummaryGrid,
+  .growthTodayGrid,
+  .growthGallery,
+  .growthWeekRow {
+    grid-template-columns: 1fr;
+  }
+  .growthBugCard {
+    flex-direction: column;
+  }
+  .growthBugImage {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+  .row {
+    flex-direction: column;
+  }
+  .guardianQuickGrid,
+  .guardianToolsGrid {
+    grid-template-columns: 1fr;
+  }
+  .guardianTopBar,
+  .guardianTopBarMain,
+  .guardianTopMeta {
+    align-items: flex-start;
+  }
+  .guardianTopBar {
+    flex-direction: column;
+  }
+  .guardianTopBarMain {
+    width: 100%;
+    justify-content: space-between;
+    margin-left: 0;
+    gap: 10px;
+  }
+  .guardianHeroMain h2 {
+    font-size: 24px;
+  }
+  .guardianQuickGrid,
+  .guardianToolsGrid,
+  .guardianConfigGrid {
+    grid-template-columns: 1fr;
+  }
+  .guardianHeroMetricRow,
+  .guardianOverviewMiniGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .guardianQuickGrid,
+  .guardianToolsGrid {
+    gap: 10px;
+  }
+  .guardianQuickCard {
+    min-height: 0;
+  }
+  .guardianChildTabs {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+  .guardianChildTab {
+    width: auto;
+    flex: 0 0 auto;
+  }
+  .guardianConfigActions {
+    flex-direction: column;
+  }
+  .guardianConfigActions .btn,
+  .guardianConfigActions .btnSecondary {
+    width: 100%;
+  }
+  .guardianOverviewMiniGrid,
+  .guardianQuickGrid,
+  .guardianToolsGrid {
+    grid-template-columns: 1fr;
+  }
+  .installEntryRow {
+    align-items: flex-start;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .gridFilters {
+    grid-template-columns: 1fr;
+  }
+  .reviewGrid {
+    grid-template-columns: 1fr;
+  }
+  .workbenchGrid,
+  .workbenchMetaGrid,
+  .worksheetGrid {
+    grid-template-columns: 1fr;
+  }
+  .problemDetailHeader {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .problemDetailHeader .btnSecondary {
+    width: 100%;
+  }
+  .problemPreviewCard,
+  .problemQuickMetaCard {
+    padding: 10px;
+  }
+  .problemPreview {
+    max-height: min(36vh, 260px);
+  }
+  .problemActionGrid {
+    grid-template-columns: 1fr;
+  }
+  .problemActionGrid .btnSecondary {
+    width: 100%;
+  }
+  .workbenchMain {
+    gap: 12px;
+  }
+  .problemLongField textarea {
+    min-height: 112px;
+    font-size: 16px;
+  }
+  .problemWorkbench .field span {
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .listItemRow {
+    align-items: flex-start;
+  }
+  .offlineBanner {
+    margin: 10px 12px 0;
+    font-size: 13px;
+  }
+  .mobileTabBar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 30;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.96);
+    border-top: 1px solid var(--border);
+    backdrop-filter: blur(14px);
+  }
+  .mobileTab {
+    min-height: 48px;
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+    text-decoration: none;
+    font-weight: 700;
+    background: transparent;
+  }
+  .mobileTab.active {
+    color: var(--brand);
+    background: var(--brand-weak);
+  }
+}

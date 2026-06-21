@@ -1,0 +1,13 @@
+[build]
+  base = "wrongbook-web"
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[functions]
+  directory = "wrongbook-web/netlify/functions"
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200

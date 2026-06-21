@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#7c3aed" />
+    <title>离线中 - 错题本</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f7f7fb;
+        --card: #ffffff;
+        --text: #111827;
+        --muted: #6b7280;
+        --brand: #7c3aed;
+        --border: #e5e7eb;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 20px;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: linear-gradient(180deg, #f7f7fb 0%, #efeaff 100%);
+        color: var(--text);
+      }
+      .card {
+        width: min(100%, 460px);
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 22px;
+        box-shadow: 0 10px 32px rgba(124, 58, 237, 0.08);
+      }
+      h1 { margin: 0 0 10px; font-size: 24px; }
+      p { margin: 0 0 10px; color: var(--muted); line-height: 1.7; }
+      .tips {
+        margin-top: 14px;
+        padding: 14px;
+        border-radius: 14px;
+        background: rgba(124, 58, 237, 0.08);
+      }
+      .row {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 18px;
+      }
+      .btn {
+        appearance: none;
+        border: none;
+        border-radius: 12px;
+        background: var(--brand);
+        color: #fff;
+        padding: 12px 14px;
+        font-size: 15px;
+        font-weight: 700;
+        cursor: pointer;
+        text-decoration: none;
+      }
+      .btnSecondary {
+        background: transparent;
+        color: var(--text);
+        border: 1px solid var(--border);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>当前处于离线状态</h1>
+      <p>网络暂时不可用，已缓存的页面仍可打开，但需要联网的功能会受到影响。</p>
+      <div class="tips">
+        <p>可继续查看已经加载过的页面。</p>
+        <p>登录、同步保存、大模型解析、云 OCR、生成练习单等功能需要恢复网络后再使用。</p>
+      </div>
+      <div class="row">
+        <button class="btn" type="button" onclick="location.reload()">重新尝试</button>
+        <a class="btn btnSecondary" href="/">回到首页</a>
+      </div>
+    </div>
+  </body>
+</html>

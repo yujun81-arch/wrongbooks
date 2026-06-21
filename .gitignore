@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+dist/
+dist-ssr/
+.wrangler/
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.local
+.env
+.env.*
+!.env.example
+coverage/
+*.tsbuildinfo

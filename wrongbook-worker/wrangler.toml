@@ -1,0 +1,17 @@
+name = "wrongbook-worker"
+main = "src/index.ts"
+compatibility_date = "2026-05-24"
+
+[vars]
+CORS_ORIGIN = "http://localhost:5173"
+OCR_SPACE_API_KEY = "helloworld"
+KIMI_API_KEY = "REPLACE_WITH_YOUR_SECRET"
+KIMI_BASE_URL = "https://api.xiaocaseai.com/v1"
+KIMI_MODEL = "GLM-5"
+DEBUG_SERVER_URL = "http://127.0.0.1:7777/event"
+DEBUG_SESSION_ID = "kimi-vision-500"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wrongbook"
+database_id = "REPLACE_ME"
